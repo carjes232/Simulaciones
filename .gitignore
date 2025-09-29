@@ -1,0 +1,87 @@
+############################################################
+# Android/Gradle: ignore generated artifacts repository-wide
+############################################################
+
+# OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE project files
+**/.idea/
+.vscode/
+*.iml
+
+# Gradle + build outputs (any module)
+.gradle/
+**/.gradle/
+build/
+**/build/
+out/
+**/out/
+dist/
+**/captures/
+.externalNativeBuild/
+**/.externalNativeBuild/
+.cxx/
+**/.cxx/
+local.properties
+**/local.properties
+
+# Android packaged/binary outputs
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+
+# Temporary and logs
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Archives and binaries
+*.zip
+*.rar
+*.exe
+*.jar
+
+# Security-sensitive signing files (do not commit)
+*.keystore
+*.jks
+*.keystore.properties
+
+# Arduino (non-Android) caches
+.cache/
+hardware/
+
+# Generated documentation and large local artifacts
+JavadocSimulPhysics/
+documentacion_simulphysics/
+
+# Non-Android trees (keep repo focused on Android apps)
+/Arduino/
+/Modulos/
+/Tareas/
+
+############################################################
+# Keep essential, non-generated files
+############################################################
+
+# Gradle Wrapper (must be committed)
+!**/gradlew
+!**/gradlew.bat
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.properties
+
+# Library jars that are part of source (e.g., in libs/)
+!**/libs/*.jar
+!/libs/simulphysics.jar
+
+# Allow sources, manifests, resources, and Gradle config by default
+# (these are not ignored above, listed here for clarity)
+# - src/** (Java/Kotlin), res/**, AndroidManifest.xml
+# - build.gradle, settings.gradle, gradle.properties, proguard files
